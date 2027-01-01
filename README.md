@@ -1,8 +1,8 @@
 ### Hi, I'm Huy-Duc Do
 
-**Machine Learning Engineer at VietinBank** and research student at FSDS Research Lab. I build the infrastructure that ML teams work on: shared GPUs, feature stores and training pipelines.
+**Machine Learning Engineer at VietinBank** and research student at FSDS Lab. I received my B.S. in Mathematical Economics from National Economics University (Vietnam) in 2025.
 
-My background is in mathematical economics. In research, I use choice modeling and psychometric theory to decide how much compute an LLM should spend on a question, based on how hard it is.
+My research spans AI agents and applied ML. In applied ML, I focus on optimization and operations research, and also work on game theory and choice modeling. In agentic AI, I study how LLMs perform reasoning tasks by applying choice modeling to their internal states, and how to build efficient, trustworthy specialist agents.
 
 #### Public work
 
@@ -25,7 +25,7 @@ My background is in mathematical economics. In research, I use choice modeling a
 
 #### Focus areas
 
-LLM inference and serving · Efficient reasoning · ML infrastructure (Kubernetes, Kubeflow, Airflow) · Feature stores (dbt, Spark, Feast) · Propensity and choice modeling
+AI agents · LLM reasoning and inference · Optimization and operations research · Game theory and choice modeling · ML infrastructure (Kubernetes, Kubeflow, Airflow) · Feature stores (dbt, Spark, Feast)
 
 #### Elsewhere
 
